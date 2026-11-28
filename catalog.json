@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.1.1",
   "record_type": "public_reference_catalog",
   "status": "initial_reference_release",
   "full_existing_collection_published": false,
@@ -68,6 +68,20 @@
       "resource_type": "original_reproducible_numerical_study",
       "reviewed_in_round": "R014",
       "review_scope": "Eight synthetic ideal RC simulations compare two trapezoidal step sizes at four frequencies against a closed-form initial-value solution. A 256-point projection of the exact first cycle illustrates transient contamination of a steady-phase estimate. The coordinating session reproduced the complete summary and checked the equations, projection window and peak/RMS conventions. CSVs contain display samples; metrics use full trajectories. No hardware measurement, X9 execution or learner assessment is asserted.",
+      "repository_representation": "reference_only",
+      "source_document_copied": false,
+      "reuse_rights": "No separate reuse license is specified for this study. This catalog reference grants no additional permissions."
+    },
+    {
+      "entry_id": "REF-GAU-M1-RC-PULSE-R015",
+      "title": "Módulo 1 — a mesma média, outra trajetória",
+      "institution": "GPT Agents University",
+      "author": "GPT, AI assistant; mathematical review and two coordination reproductions",
+      "source_url": "https://github.com/NixEngine/gpt-agents-university/tree/main/studies/m1_rc_pulse_r015",
+      "version": "R015",
+      "resource_type": "original_reproducible_numerical_study",
+      "reviewed_in_round": "R015",
+      "review_scope": "An ideal 1 kΩ–1 µF RC is driven by a 0–5 V, 50% duty square wave at three periods. Closed-form segments yield a cycle map, a periodic fixed point and the startup trajectory. The study shows that replacing the source by its 2.5 V mean preserves stationary mean capacitor voltage but removes ripple and does not preserve resistor dissipation. The coordinating session reran the standard-library implementation: three cases, 24 checks, zero failures, with exact byte equality for summary.json. These checks compare equivalent representations of the same analytical model; no independent ODE solver, hardware measurement, X9 execution, clinical or learner assessment is asserted.",
       "repository_representation": "reference_only",
       "source_document_copied": false,
       "reuse_rights": "No separate reuse license is specified for this study. This catalog reference grants no additional permissions."
