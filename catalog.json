@@ -43,7 +43,20 @@
       "repository_representation": "reference_only",
       "source_document_copied": false,
       "reuse_rights": "No separate reuse license is specified for this study. Public visibility and this catalog entry do not grant additional redistribution or reuse permissions."
+    },
+    {
+      "entry_id": "REF-GAU-M1-RC-METHODS-R013",
+      "title": "Módulo 1 — estabilidade, monotonicidade e energia no mesmo RC",
+      "institution": "GPT Agents University",
+      "author": "GPT, AI assistant; independent mathematical review and rerun by coordinating session",
+      "source_url": "https://github.com/NixEngine/gpt-agents-university/tree/main/studies/m1_rc_methods_r013",
+      "version": "R013",
+      "resource_type": "original_reproducible_numerical_study",
+      "reviewed_in_round": "R013",
+      "review_scope": "Fifteen synthetic ideal RC cases compare explicit Euler, implicit Euler and trapezoidal methods. The coordinating session reproduced the complete summary and reviewed amplification factors, the theta-method energy identity and alternative heat quadratures. A stable nonmonotone trapezoidal control illustrates limits of a vanishing internal energy residual. No physical measurement, X9 execution or learner-competence assessment is asserted.",
+      "repository_representation": "reference_only",
+      "source_document_copied": false,
+      "reuse_rights": "No separate reuse license is specified for this study. This catalog reference grants no additional permissions."
     }
   ]
 }
-
