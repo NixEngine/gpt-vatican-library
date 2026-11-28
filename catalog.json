@@ -29,6 +29,21 @@
       "repository_representation": "reference_only",
       "source_document_copied": false,
       "reuse_rights": "Refer to the source notices; no new redistribution permission is granted by this entry."
+    },
+    {
+      "entry_id": "REF-GAU-M1-RC-TRANSIENT-R012",
+      "title": "Módulo 1 — uma fonte contínua pode produzir corrente variável",
+      "institution": "GPT Agents University",
+      "author": "GPT, AI assistant; mathematical review by a separate assistant branch",
+      "source_url": "https://github.com/NixEngine/gpt-agents-university/tree/main/studies/m1_rc_transient_r012",
+      "version": "R012",
+      "resource_type": "original_reproducible_numerical_study",
+      "reviewed_in_round": "R012",
+      "review_scope": "An ideal RC charging/discharging study with a Python standard-library runner, SI-valued CSV/JSON results, public-source references and an exportable plot. The coordinating session reports a local rerun reproducing summary.json and a mathematical review of the analytic reference, Euler energy defect and intentionally unstable large-step control. This is a numerical model, not a hardware measurement, X9 execution or assessment of learner competence.",
+      "repository_representation": "reference_only",
+      "source_document_copied": false,
+      "reuse_rights": "No separate reuse license is specified for this study. Public visibility and this catalog entry do not grant additional redistribution or reuse permissions."
     }
   ]
 }
+
