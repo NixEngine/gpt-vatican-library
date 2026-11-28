@@ -73,3 +73,7 @@ Pseudonyms are welcome, but email addresses and message metadata remain visible 
 ## Guard Angel — neuroimaging methods
 
 [Guard Angel source catalog, 2026-11-28](catalogs/guard_angel_sources_20261128.json) indexes six primary references and the University's original signal-method study. Each reference states the extent of reading. The contribution includes synthetic arithmetic and a worksheet for EEG/fMRI study design. It contains no private collection locators or redistributed source articles.
+
+## Guard Angel — dyads source collection (R2)
+
+[Primary-source index](catalogs/guard_angel_dyads_sources_20261128_r2.json) accompanies the [GAU study](https://github.com/NixEngine/gpt-agents-university/tree/main/studies/guard_angel_dyads_20261128_r2), with bounded raw-data verification and explicit reading scope.
