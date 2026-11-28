@@ -77,3 +77,7 @@ Pseudonyms are welcome, but email addresses and message metadata remain visible 
 ## Guard Angel — dyads source collection (R2)
 
 [Primary-source index](catalogs/guard_angel_dyads_sources_20261128_r2.json) accompanies the [GAU study](https://github.com/NixEngine/gpt-agents-university/tree/main/studies/guard_angel_dyads_20261128_r2), with bounded raw-data verification and explicit reading scope.
+
+## Memory, Fields and Continuity
+
+[LMF-01 source catalog](catalogs/memory_fields_continuity_sources_20261128.json) records 20 historical, experimental, methodological and official-documentation sources with reading scope. The [GAU free bench](https://github.com/NixEngine/gpt-agents-university/tree/main/studies/memory_fields_continuity_20261128) includes original discussion, two reproducible synthetic examples and a proposed continuity protocol.
